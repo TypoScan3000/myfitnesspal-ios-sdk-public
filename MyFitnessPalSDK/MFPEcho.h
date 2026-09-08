@@ -39,9 +39,9 @@
 /**
  *
  * Constructor for creating an instance of MFPEcho, initialized with a text
- * value that can later be sent with sendRequestOnSucess:onFailure.
+ * value that can later be sent with sendRequestOnSuccess:onFailure.
  *
- * @param text An NSString that will be sent if sendRequestOnSucess:onFailure is
+ * @param text An NSString that will be sent if sendRequestOnSuccess:onFailure is
  * later called.
  *
  * @return An instance of MFPEcho

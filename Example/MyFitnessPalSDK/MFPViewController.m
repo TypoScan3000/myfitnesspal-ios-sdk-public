@@ -105,7 +105,7 @@
 
 - (void)refreshActiveToken:(id)sender {
   [[MFPSession activeSession] refreshAccessTokenOnSuccess:^{
-    NSLog(@"Acess token refreshed");
+    NSLog(@"Access token refreshed");
     [self updateUI];
   } onFailure:^(NSError *__autoreleasing *error) {
     NSLog(@"Failed to refresh access token with error: \n%@", *error);

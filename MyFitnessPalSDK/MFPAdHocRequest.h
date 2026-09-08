@@ -55,7 +55,7 @@ typedef void(^MFPAdHocRequestFailureCallback)(NSError **error);
  *
  * Send an ad-hoc request to the MyFitnessPal API. Note that you do not
  * need to include the access token or the action name in the request parameters.
- * These are inlucded in every API request, by the connection handler in the SDK.
+ * These are included in every API request, by the connection handler in the SDK.
  *
  * @param actionName String that defines the specific action within the API.
  *

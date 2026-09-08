@@ -102,7 +102,7 @@ See the following properties on `MFPAccessTokenData`:
 ```objc
 - (void)refreshActiveToken:(id)sender {
   [[MFPSession activeSession] refreshAccessTokenOnSuccess:^{
-    NSLog(@"Acess token refreshed");
+    NSLog(@"Access token refreshed");
   } onFailure:^(NSError *__autoreleasing *error) {
     NSLog(@"Failed to refresh access token");
   }];

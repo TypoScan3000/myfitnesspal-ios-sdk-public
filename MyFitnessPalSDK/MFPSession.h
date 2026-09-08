@@ -59,14 +59,14 @@ typedef void (^MFPFailureCallback)(NSError **error);
 /**
  * @memberof MFPSession
  *
- * Diary permission, used when request an access token or authorization code
+ * Diary permission, used when requesting an access token or authorization code
  */
 extern NSString *const MFPPermissionTypeDiary;
 
 /**
  *  @memberof MFPSession
  *
- * Ready-only diary permission, used when request an access token or authorization code
+ * Read-only diary permission, used when requesting an access token or authorization code
  */
 extern NSString *const MFPPermissionTypeDiaryReadOnly;
 
@@ -131,7 +131,7 @@ extern NSString *const MFPAuthorizationTypeCode;
  *
  * @param permissions Array of strings, representing individual permissions. Currently, only `diary` and `diary_readonly` are supported. Should use constants MFPPermissionTypeDiary and MFPPermissionTypeDiaryReadOnly.
  *
- * @param onSuccess sucess block, type MFPSuccessCallback
+ * @param onSuccess success block, type MFPSuccessCallback
  *
  * @param onFailure failure block, type MFPFailureCallback
  *
@@ -148,7 +148,7 @@ extern NSString *const MFPAuthorizationTypeCode;
  *
  * @param accessTokenData Instance of MFPAccessTokenData containing access and refresh tokens
  *
- * @param onSuccess sucess block, type MFPSuccessCallback
+ * @param onSuccess success block, type MFPSuccessCallback
  *
  * @param onFailure failure block, type MFPFailureCallback
  *
@@ -165,7 +165,7 @@ extern NSString *const MFPAuthorizationTypeCode;
  *
  * @param permissions Array of strings, representing individual permissions. Currently, only `diary` and `diary_readonly` are supported. Should use constants MFPPermissionTypeDiary and MFPPermissionTypeDiaryReadOnly.
  *
- * @param onSuccess sucess block, type MFPSuccessCallback
+ * @param onSuccess success block, type MFPSuccessCallback
  *
  * @param onFailure failure block, type MFPFailureCallback
  *
@@ -202,7 +202,7 @@ extern NSString *const MFPAuthorizationTypeCode;
 
 /**
  *
- * URL open handler when app is being opened by an another, external app (i.e. the MyFitnessPal native app for iOS). Checks the [url scheme] and [url path] to ensure it is the correct handler. You can optionally check [url scheme] to see that it matches the pattern of `mfp-[client ID]-[url scheme suffix]` and then invoke this method.
+ * URL open handler when app is being opened by another, external app (i.e. the MyFitnessPal native app for iOS). Checks the [url scheme] and [url path] to ensure it is the correct handler. You can optionally check [url scheme] to see that it matches the pattern of `mfp-[client ID]-[url scheme suffix]` and then invoke this method.
  *
  * @param url Instance of NSURL, received by application:openURL:sourceApplication:annotation:
  *            in AppDelegate

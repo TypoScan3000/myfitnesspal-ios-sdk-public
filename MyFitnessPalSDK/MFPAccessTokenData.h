@@ -97,7 +97,7 @@
 
 /**
  *
- *  Instance method to create a new, refreshed accessTokenData object from an existing one
+ *  Class method to create a new, refreshed accessTokenData object from an existing one
  *
  *  @param existingAccessTokenData Original accessTokenData object
  *
@@ -105,7 +105,7 @@
  *
  *  @param tokenType Refreshed access token type (i.e. Bearer)
  *
- *  @param expirationDate Date when the authorization code expires - default is 10 minutes from time of issuance
+ *  @param expirationDate Date when the refreshed access token expires
  *
  *  @return MFPAccessTokenData object
  */
@@ -118,7 +118,7 @@
  *
  *  Checks to verify if the access token is expired
  *
- *  @return Returns YES is token is expired, NO otherwise
+ *  @return Returns YES if token is expired, NO otherwise
  */
 - (BOOL)accessTokenIsExpired;
 
